@@ -15,7 +15,7 @@ fetch(url)
 .then(data=>{
     console.log(data)
     afficheToday(data.current)
-    weatherBg(data.current.weaher_code)
+    weatherBg(data.current.weather_code)
 })
 
 
